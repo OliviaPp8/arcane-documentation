@@ -1,6 +1,6 @@
 # 🚀 Arcane Integrates TradingView Charts to Deliver a Next-Generation Crypto Strategy Experience
 
-We’re excited to announce that **Arcane**, the AI-powered crypto trading platform that lets users **create, backtest, and deploy strategies simply by chatting**, has officially integrated **TradingView’s Advanced Charting Library** into our platform.
+We’re excited to announce that **Arcane**, the AI-powered crypto trading platform that lets users **deisgn, backtest, and deploy strategies simply by chatting**, has officially integrated **TradingView’s Advanced Charting Library** into our platform.
 
 This integration brings the most familiar and powerful charting experience in the crypto industry directly into Arcane—enhancing strategy development, transparency, and user confidence from day one.
 
@@ -48,7 +48,9 @@ This means users can instantly visualize trade entries, exits, and performance u
 
 We’re just getting started. In upcoming releases, Arcane will introduce:
 
-🤖 **AI-Assisted Market Analysis & Suggestions**
+🤖 **More Trading Pairs**
+⏰ **Second-level K-line Backtesting**
+📑 **Futures and Options Support**
 ⚡ **One-click Automated Trading (Live Execution)**
 🌐 **Multi-Exchange Connectivity**
 📢 **Smart Signal Alerts & Notifications**
@@ -59,7 +61,7 @@ With TradingView at the core of our charting experience, these features will fee
 
 ## 🎯 Our Vision
 
-We believe the future of trading is:
+We believe the future of pro-level trading is:
 
 * AI-driven
 * Accessible to everyone
